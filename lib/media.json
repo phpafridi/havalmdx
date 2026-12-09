@@ -1,0 +1,512 @@
+{
+ "haval-h6-phev": {
+  "hero": "/images/models/haval-h6-phev/hero.webp",
+  "heroW": 1440,
+  "heroH": 798,
+  "card": "/images/models/haval-h6-phev/card.webp",
+  "exterior": "/images/models/haval-h6-phev/exterior.webp",
+  "interior": "/images/models/haval-h6-phev/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/haval-h6-phev/g1.webp",
+    "w": 1200,
+    "h": 578,
+    "label": "Exterior"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g2.webp",
+    "w": 1200,
+    "h": 539,
+    "label": "Bold Design"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g3.webp",
+    "w": 1200,
+    "h": 1794,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g4.webp",
+    "w": 1200,
+    "h": 796,
+    "label": "Refined Sophistication"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g5.webp",
+    "w": 1200,
+    "h": 872,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g6.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g7.webp",
+    "w": 1047,
+    "h": 1242,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g8.webp",
+    "w": 1200,
+    "h": 902,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g9.webp",
+    "w": 1043,
+    "h": 571,
+    "label": "Premium Sound"
+   },
+   {
+    "src": "/images/models/haval-h6-phev/g10.webp",
+    "w": 1200,
+    "h": 633,
+    "label": null
+   }
+  ]
+ },
+ "haval-h6": {
+  "hero": "/images/models/haval-h6/hero.webp",
+  "heroW": 2400,
+  "heroH": 1330,
+  "card": "/images/models/haval-h6/card.webp",
+  "exterior": "/images/models/haval-h6/exterior.webp",
+  "interior": "/images/models/haval-h6/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/haval-h6/g1.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/haval-h6/g2.webp",
+    "w": 1047,
+    "h": 1242,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/haval-h6/g3.webp",
+    "w": 1200,
+    "h": 902,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/haval-h6/g4.webp",
+    "w": 1043,
+    "h": 571,
+    "label": "Premium Sound"
+   }
+  ]
+ },
+ "haval-h6-hev": {
+  "hero": "/images/models/haval-h6-hev/hero.webp",
+  "heroW": 1440,
+  "heroH": 798,
+  "card": "/images/models/haval-h6-hev/card.webp",
+  "exterior": "/images/models/haval-h6-hev/exterior.webp",
+  "interior": "/images/models/haval-h6-hev/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/haval-h6-hev/g1.webp",
+    "w": 1200,
+    "h": 539,
+    "label": "Bold Design"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g2.webp",
+    "w": 1200,
+    "h": 1794,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g3.webp",
+    "w": 1200,
+    "h": 796,
+    "label": "Refined Sophistication"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g4.webp",
+    "w": 1200,
+    "h": 872,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g5.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g6.webp",
+    "w": 1047,
+    "h": 1242,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g7.webp",
+    "w": 1200,
+    "h": 902,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g8.webp",
+    "w": 1043,
+    "h": 571,
+    "label": "Premium Sound"
+   },
+   {
+    "src": "/images/models/haval-h6-hev/g9.webp",
+    "w": 1400,
+    "h": 738,
+    "label": null
+   }
+  ]
+ },
+ "haval-h6-gt": {
+  "hero": "/images/models/haval-h6-gt/hero.webp",
+  "heroW": 2400,
+  "heroH": 1255,
+  "card": "/images/models/haval-h6-gt/card.webp",
+  "exterior": "/images/models/haval-h6-gt/exterior.webp",
+  "interior": "/images/models/haval-h6-gt/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/haval-h6-gt/g1.webp",
+    "w": 1026,
+    "h": 745,
+    "label": "Bold Design"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g2.webp",
+    "w": 1200,
+    "h": 578,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g3.webp",
+    "w": 1123,
+    "h": 745,
+    "label": "Refined Sophistication"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g4.webp",
+    "w": 1196,
+    "h": 1787,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g5.webp",
+    "w": 1011,
+    "h": 1248,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g6.webp",
+    "w": 698,
+    "h": 829,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g7.webp",
+    "w": 695,
+    "h": 381,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g8.webp",
+    "w": 695,
+    "h": 381,
+    "label": "Premium Sound"
+   },
+   {
+    "src": "/images/models/haval-h6-gt/g9.webp",
+    "w": 1400,
+    "h": 738,
+    "label": null
+   }
+  ]
+ },
+ "haval-jolion": {
+  "hero": "/images/models/haval-jolion/hero.webp",
+  "heroW": 2400,
+  "heroH": 1330,
+  "card": "/images/models/haval-jolion/card.webp",
+  "exterior": "/images/models/haval-jolion/exterior.webp",
+  "interior": "/images/models/haval-jolion/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/haval-jolion/g1.webp",
+    "w": 1200,
+    "h": 539,
+    "label": "Bold Design"
+   },
+   {
+    "src": "/images/models/haval-jolion/g2.webp",
+    "w": 1200,
+    "h": 1793,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/haval-jolion/g3.webp",
+    "w": 1200,
+    "h": 796,
+    "label": "Refined Sophistication"
+   },
+   {
+    "src": "/images/models/haval-jolion/g4.webp",
+    "w": 1200,
+    "h": 872,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/haval-jolion/g5.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/haval-jolion/g6.webp",
+    "w": 1047,
+    "h": 1242,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/haval-jolion/g7.webp",
+    "w": 1200,
+    "h": 902,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/haval-jolion/g8.webp",
+    "w": 1043,
+    "h": 571,
+    "label": "Premium Sound"
+   },
+   {
+    "src": "/images/models/haval-jolion/g9.webp",
+    "w": 1200,
+    "h": 633,
+    "label": null
+   }
+  ]
+ },
+ "ora-07": {
+  "hero": "/images/models/ora-07/hero.webp",
+  "heroW": 2400,
+  "heroH": 1330,
+  "card": "/images/models/ora-07/card.webp",
+  "exterior": "/images/models/ora-07/exterior.webp",
+  "interior": "/images/models/ora-07/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/ora-07/g1.webp",
+    "w": 1200,
+    "h": 539,
+    "label": "Bold Design"
+   },
+   {
+    "src": "/images/models/ora-07/g2.webp",
+    "w": 1200,
+    "h": 1794,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/ora-07/g3.webp",
+    "w": 1200,
+    "h": 796,
+    "label": "Refined Sophistication"
+   },
+   {
+    "src": "/images/models/ora-07/g4.webp",
+    "w": 1200,
+    "h": 872,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/ora-07/g5.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/ora-07/g6.webp",
+    "w": 1047,
+    "h": 1242,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/ora-07/g7.webp",
+    "w": 1200,
+    "h": 902,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/ora-07/g8.webp",
+    "w": 1043,
+    "h": 571,
+    "label": "Premium Sound"
+   }
+  ]
+ },
+ "ora-5": {
+  "hero": "/images/models/ora-5/hero.webp",
+  "heroW": 1920,
+  "heroH": 1064,
+  "card": "/images/models/ora-5/card.webp",
+  "exterior": null,
+  "interior": null,
+  "gallery": [
+   {
+    "src": "/images/models/ora-5/g1.webp",
+    "w": 1400,
+    "h": 1727,
+    "label": null
+   },
+   {
+    "src": "/images/models/ora-5/g2.webp",
+    "w": 1400,
+    "h": 629,
+    "label": null
+   },
+   {
+    "src": "/images/models/ora-5/g3.webp",
+    "w": 1400,
+    "h": 1017,
+    "label": null
+   },
+   {
+    "src": "/images/models/ora-5/g4.webp",
+    "w": 1400,
+    "h": 929,
+    "label": null
+   },
+   {
+    "src": "/images/models/ora-5/g5.webp",
+    "w": 1400,
+    "h": 674,
+    "label": null
+   }
+  ]
+ },
+ "tank-500-hev": {
+  "hero": "/images/models/tank-500-hev/hero.webp",
+  "heroW": 1920,
+  "heroH": 1061,
+  "card": "/images/models/tank-500-hev/card.webp",
+  "exterior": "/images/models/tank-500-hev/exterior.webp",
+  "interior": "/images/models/tank-500-hev/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/tank-500-hev/g1.webp",
+    "w": 800,
+    "h": 1196,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/tank-500-hev/g2.webp",
+    "w": 800,
+    "h": 531,
+    "label": "Refined Sophistication"
+   },
+   {
+    "src": "/images/models/tank-500-hev/g3.webp",
+    "w": 800,
+    "h": 443,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/tank-500-hev/g4.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/tank-500-hev/g5.webp",
+    "w": 1200,
+    "h": 633,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/tank-500-hev/g6.webp",
+    "w": 1043,
+    "h": 571,
+    "label": "Premium Sound"
+   },
+   {
+    "src": "/images/models/tank-500-hev/g7.webp",
+    "w": 1400,
+    "h": 765,
+    "label": null
+   },
+   {
+    "src": "/images/models/tank-500-hev/g8.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   }
+  ]
+ },
+ "tank-500-phev": {
+  "hero": "/images/models/tank-500-phev/hero.webp",
+  "heroW": 1920,
+  "heroH": 1280,
+  "card": "/images/models/tank-500-phev/card.webp",
+  "exterior": null,
+  "interior": "/images/models/tank-500-phev/interior.webp",
+  "gallery": [
+   {
+    "src": "/images/models/tank-500-phev/g1.webp",
+    "w": 1200,
+    "h": 1794,
+    "label": "Drive with Confidence"
+   },
+   {
+    "src": "/images/models/tank-500-phev/g2.webp",
+    "w": 1200,
+    "h": 796,
+    "label": "Peace of Mind"
+   },
+   {
+    "src": "/images/models/tank-500-phev/g3.webp",
+    "w": 1200,
+    "h": 902,
+    "label": "Comfort Seating"
+   },
+   {
+    "src": "/images/models/tank-500-phev/g4.webp",
+    "w": 1200,
+    "h": 578,
+    "label": "Smart Infotainment"
+   },
+   {
+    "src": "/images/models/tank-500-phev/g5.webp",
+    "w": 1200,
+    "h": 1480,
+    "label": "Driving Experience"
+   },
+   {
+    "src": "/images/models/tank-500-phev/g6.webp",
+    "w": 1047,
+    "h": 1242,
+    "label": "Premium Sound"
+   },
+   {
+    "src": "/images/models/tank-500-phev/g7.webp",
+    "w": 1400,
+    "h": 933,
+    "label": null
+   },
+   {
+    "src": "/images/models/tank-500-phev/g8.webp",
+    "w": 1400,
+    "h": 788,
+    "label": null
+   }
+  ]
+ }
+}
